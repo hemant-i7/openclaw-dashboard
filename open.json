@@ -1,0 +1,27 @@
+{
+  "name": "OpenClaw Dashboard",
+  "description": "REST API surface for 7 OpenClaw agents to push status, tasks, conversations, and metrics into Supabase.",
+  "endpoints": [
+    {
+      "method": "POST",
+      "path": "/api/agents/:id/update",
+      "summary": "Upsert agent status, tokens, cost, last action, memory path, and logs."
+    },
+    {
+      "method": "POST",
+      "path": "/api/tasks",
+      "summary": "Create or update a task attached to an agent."
+    },
+    {
+      "method": "POST",
+      "path": "/api/conversations",
+      "summary": "Append one or many chat messages to the conversations table."
+    },
+    {
+      "method": "GET",
+      "path": "/api/agents",
+      "summary": "Read-only list of agents for the dashboard grid."
+    }
+  ]
+}
+
